@@ -5,6 +5,7 @@ let name = document.querySelector(".myName");
 let name2= document.querySelector(".name2");
 let linkEl= document.querySelector("a");
 let imageEl=document.querySelector("img");
+let btnEl = document.querySelector(".resize-btn");
 
 console.log(name);
 
@@ -33,3 +34,13 @@ name.style.padding="20px";
 // to apply style of a css file or to remove it
 name2.classList.remove("test");
 name2.classList.add('test');
+
+// Event listener is used to handle events in JavaScript. It allows you to execute a function when a specific event occurs on an element, such as a click, hover, or keypress. addEventListener(type, fuction).
+
+function resizeImage(){
+  imageEl.style.width="500px";
+  imageEl.style.height="500px";
+  console.log("Button Clicked");
+}
+
+btnEl.addEventListener("click", resizeImage);
